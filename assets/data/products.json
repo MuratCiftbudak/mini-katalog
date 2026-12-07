@@ -1,0 +1,8 @@
+[
+  {"id": 1, "title": "Studio kulaklık", "description": "Gün boyu konfor sunan, dengeli ve güçlü ses deneyimine sahip kablosuz kulaklık.", "category": "Ses", "price": 2499.90, "rating": 4.8, "stock": 18, "image": "assets/images/headphones.png", "brand": "Nova Audio"},
+  {"id": 2, "title": "Akıllı saat", "description": "Aktivite takibi, bildirimler ve uzun pil ömrü tek bir sade tasarımda.", "category": "Giyilebilir", "price": 3899.00, "rating": 4.7, "stock": 12, "image": "assets/images/watch.png", "brand": "Nova Fit"},
+  {"id": 3, "title": "Kompakt hoparlör", "description": "Küçük gövdede dolgun ses. Evde ve dışarıda müziğin yanında.", "category": "Ses", "price": 1799.50, "rating": 4.6, "stock": 24, "image": "assets/images/speaker.png", "brand": "Nova Audio"},
+  {"id": 4, "title": "Günlük sırt çantası", "description": "Düzenli bölmeleri ve suya dayanıklı kumaşıyla şehir yaşamı için tasarlandı.", "category": "Yaşam", "price": 1299.00, "rating": 4.5, "stock": 31, "image": "assets/images/backpack.png", "brand": "Forma"},
+  {"id": 5, "title": "Kablosuz kulak içi", "description": "Net görüşmeler ve hareket halindeyken kesintisiz müzik için hafif kulaklık.", "category": "Ses", "price": 2199.00, "rating": 4.9, "stock": 9, "image": "assets/images/earbuds.png", "brand": "Nova Audio"},
+  {"id": 6, "title": "Masa lambası", "description": "Çalışma alanınıza yumuşak ışık ve zamansız bir görünüm katar.", "category": "Yaşam", "price": 999.00, "rating": 4.4, "stock": 16, "image": "assets/images/lamp.png", "brand": "Forma"}
+]

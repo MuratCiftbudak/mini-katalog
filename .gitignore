@@ -1,0 +1,21 @@
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+.DS_Store
+/screenshots/hayatımın beyni/
+/screenshots/hayatımın beyni/**
+/work/
+/outputs/*.zip
+/.idea/
+/*.iml
+android/*.iml
