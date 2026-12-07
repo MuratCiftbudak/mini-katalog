@@ -18,7 +18,7 @@ Bu liste, paylaşılan beş sayfalık mobil uygulama yönergesini kullanıcı is
 | Yönergede zorunlu tutulan ek Flutter paketi olmaması | Yalnızca Flutter SDK; Dart `dart:io` ile HTTP | Sağlandı |
 | README: ad, açıklama, Flutter sürümü ve çalıştırma | `README.md` | Sağlandı; hedeflenen sürüm belirtilmiştir |
 | Ekran görüntüleri | 5 güncel PNG: Keşfet, WantAPI kataloğu, DummyJSON kataloğu, ürün detayı ve Sepet | Tamamlandı |
-| Herkese açık GitHub repository URL'si | GitHub oluşturma komutları README'de hazır; alakasız `screenshots/hayatımın beyni/` klasörü `.gitignore` ile dışarıda | **Eksik:** uzak repository ve URL yok |
+| Herkese açık GitHub repository URL'si | [MuratCiftbudak/mini-katalog](https://github.com/MuratCiftbudak/mini-katalog); alakasız `screenshots/hayatımın beyni/` klasörü `.gitignore` ile hariç | Tamamlandı; public depo doğrulandı |
 
 ## İsteğe bağlı API'ler
 
@@ -42,6 +42,6 @@ API çıktıları farklı JSON şekillerinde gelebileceği için servis üst sev
 
 Flutter SDK kurulumunu, Android Studio/VS Code kurulumunu ve başlangıçtaki ayrı “Hello World” ders adımını kaynak kodu içinde otomatik tamamlamak mümkün değildir; bunlar geliştirme ortamı/eğitim aşamalarıdır. Çalıştırma ve ekran yakalama adımları README'de verilmiştir.
 
-## Tamamlanması gereken son teslim adımları
+## Son teslim durumu
 
-1. GitHub'da public repository oluşturup URL'yi README'ye ve teslim kaydına ekleyin.
+Flutter uygulaması, platform klasörleri ve ekran görüntüleri hazırlandı; public GitHub deposu oluşturuldu ve URL README'ye eklendi.

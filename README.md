@@ -32,18 +32,9 @@ flutter run
 
 Komut, standart Android ve iOS runner dosyalarını Flutter SDK ile üretir ve bağımlılıkları alır. İnternet erişimi olan cihaz WantAPI'yi dener; bağlantı sağlanamazsa yerel ürün verisiyle çalışır. İnternet izni Android manifestine eklenmiştir.
 
-## GitHub teslimi
+## GitHub repository
 
-Bu proje yönergesindeki public repository ölçütü için GitHub oturumu gerekir. Oturum açtıktan sonra proje kökünde:
-
-```sh
-git init -b main
-git add .
-git commit -m "Mini katalog uygulamasını ekle"
-gh repo create nova-mini-katalog --public --source=. --remote=origin --push
-```
-
-`gh auth login` ile GitHub CLI oturumunu açın. Repository oluşturulduktan sonra public URL'yi README'ye ekleyin.
+Proje public olarak GitHub'a yüklendi: [MuratCiftbudak/mini-katalog](https://github.com/MuratCiftbudak/mini-katalog).
 
 ## Ekran görüntüleri
 
